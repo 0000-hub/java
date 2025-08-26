@@ -1,0 +1,2 @@
+This is the output file.
+File handling in Java is successful!
